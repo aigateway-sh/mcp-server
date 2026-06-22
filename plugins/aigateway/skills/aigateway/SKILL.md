@@ -8,6 +8,7 @@ description: Use when integrating with, calling, or choosing models on AIgateway
 One API key, every model, every modality. AIgateway is a drop-in OpenAI-compatible endpoint in front of 1000+ models. Keep your existing OpenAI SDK code; change the base URL and key.
 
 - HTTP API: `https://api.aigateway.sh/v1`
+- Anthropic Messages API: `POST /v1/messages` and `POST /anthropic/v1/messages` (+ `…/count_tokens`) — the official Anthropic SDK and Claude Code work drop-in; auth via `x-api-key: sk-aig-...` (or Bearer) with header `anthropic-version: 2023-06-01`. Any catalog slug is selectable (bare `claude-*` names resolve to `anthropic/*`; pass `provider/slug` to run on any other model).
 - MCP server: `https://api.aigateway.sh/mcp` (Streamable HTTP, MCP 2025-03-26) · legacy SSE `…/mcp/sse` · inspector `…/mcp/inspect`
 - Auth: `Authorization: Bearer sk-aig-...` — get a key at https://aigateway.sh/signin
 
