@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "aigateway-sh",
+  "owner": {
+    "name": "AIgateway",
+    "email": "support@aigateway.sh",
+    "url": "https://aigateway.sh"
+  },
+  "plugins": [
+    {
+      "name": "aigateway",
+      "source": "./plugins/aigateway",
+      "description": "Call 1000+ AI models across every modality through one OpenAI-compatible API. Bundles the AIgateway MCP server (live model discovery + invocation) and a skill that teaches the discovery loop.",
+      "version": "0.1.0",
+      "author": { "name": "AIgateway", "email": "support@aigateway.sh" },
+      "homepage": "https://aigateway.sh",
+      "keywords": ["aigateway", "mcp", "llm", "openai-compatible", "model-router", "ai"]
+    }
+  ]
+}

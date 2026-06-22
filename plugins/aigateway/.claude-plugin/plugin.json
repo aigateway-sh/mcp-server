@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "aigateway",
+  "displayName": "AIgateway",
+  "version": "0.1.0",
+  "description": "One OpenAI-compatible API to 1000+ models across every modality. Installs the AIgateway MCP server (list_models / search_models / get_model + invocation tools) and a skill that teaches the agent to discover models live before calling them.",
+  "author": { "name": "AIgateway", "email": "support@aigateway.sh", "url": "https://aigateway.sh" },
+  "homepage": "https://aigateway.sh",
+  "repository": "https://github.com/aigateway-sh/mcp-server",
+  "license": "MIT",
+  "keywords": ["aigateway", "mcp", "llm", "openai-compatible", "model-router", "ai", "embeddings", "image", "audio", "video"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "AIgateway API key",
+      "description": "Your AIgateway key (starts with sk-aig-). Get one at https://aigateway.sh/signin.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "aigateway": {
+      "type": "http",
+      "url": "https://api.aigateway.sh/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_key}" }
+    }
+  }
+}
