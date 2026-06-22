@@ -11,8 +11,6 @@ One API key, every model, every modality. AIgateway is a drop-in OpenAI-compatib
 - MCP server: `https://api.aigateway.sh/mcp` (Streamable HTTP, MCP 2025-03-26) · legacy SSE `…/mcp/sse` · inspector `…/mcp/inspect`
 - Auth: `Authorization: Bearer sk-aig-...` — get a key at https://aigateway.sh/signin
 
-> If you installed this as a plugin, the AIgateway MCP server is already wired up — call its tools directly (below). Otherwise add it from the snippet under "MCP".
-
 ## Golden rule: discover live, never guess
 
 The catalog changes every day. Do **not** hardcode model ids, prices, or context windows from memory — they go stale. Before invoking a model you have not used, look up its real contract:
